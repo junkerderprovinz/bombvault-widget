@@ -124,8 +124,8 @@ jobs:
             || { echo "::error::SHA256 not written into bombvaultwidget.plg"; exit 1; }
           grep -qE "<!ENTITY version[[:space:]]+\"${ver}\">" plugin/bombvaultwidget.plg \
             || { echo "::error::version not written into bombvaultwidget.plg"; exit 1; }
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "junkerderprovinz"
+          git config user.email "jdp@braethoria.com"
           if git diff --quiet -- plugin/bombvaultwidget.plg; then
             echo "bombvaultwidget.plg already current, nothing to commit"
           else
