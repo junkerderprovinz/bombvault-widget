@@ -64,17 +64,19 @@ A small Unraid plugin (no daemon, no container) that registers a native dashboar
 
 <p><a id="3-screenshots" href="#3-screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/3-screenshots-dark.svg"><img src=".github/assets/sections/3-screenshots.svg" alt="3. Screenshots" width="100%"></picture></a></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/tile.png" alt="BombVault Activity tile on the Unraid dashboard" width="90%">
-  <br><em>The BombVault Activity tile on the Unraid dashboard: every backup, restore and verify scrolls by in the dark terminal-style log, with the pulsing "next: …" line at the bottom.</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/tile.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/tile-light.png" alt="The BombVault Activity tile on the Unraid dashboard with a log of finished backups and the next one planned for 03:00" width="100%"></picture></p>
+
+### Watch it tick, right on your dashboard
+
+Every backup, restore and check scrolls by in the tile. The last line tells you what runs next.
 
 <br>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/settings.png" alt="BombVault Widget settings page" width="90%">
-  <br><em>Settings under Utilities: the BombVault URL and the widget token, a one-click connection test, and a short note on how the tile behaves.</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/settings.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/bombvault-widget/main/.github/assets/screenshots/settings-light.png" alt="The settings page of BombVault Widget with the BombVault URL, a hidden widget token and a successful connection test" width="100%"></picture></p>
+
+### A URL and a token. That's the setup.
+
+Enter both and test the connection with one click. The tile then shows up on the dashboard by itself.
 
 <p><a id="4-requirements" href="#4-requirements"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/4-requirements-dark.svg"><img src=".github/assets/sections/4-requirements.svg" alt="4. Requirements" width="100%"></picture></a></p>
 
